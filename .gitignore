@@ -1,0 +1,32 @@
+# --- Entornos virtuales y cachés de Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Credenciales y configuración local (NUNCA se suben) ---
+.env
+
+# --- Datos institucionales y archivos pesados ---
+# El registro de incidentes pertenece a la Municipalidad Provincial de Tarma: no se publica.
+data/raw/*
+!data/raw/.gitkeep
+data/runtime/
+*.xlsx
+*.csv
+*.sqlite3
+*.db
+
+# --- Modelos entrenados (binarios) y evidencias generadas ---
+*.joblib
+evidencias/
+
+# --- Sistema operativo y editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

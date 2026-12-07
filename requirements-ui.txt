@@ -1,0 +1,5 @@
+# Opcional: recorrido automático de la interfaz con capturas (scripts/caso_real_ui.py)
+# pip install -r requirements-ui.txt
+# En Windows usa Microsoft Edge ya instalado; en Linux ejecute además:  python -m playwright install chromium
+playwright==1.65.3
+greenlet==3.5.6
