@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRI · Predicción del nivel de riesgo de incidentes · MPT</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="barra">
+  <div><strong>SRI</strong> · Predicción del nivel de riesgo de incidentes <span class="sub">Oficina de Informática · Municipalidad Provincial de Tarma</span></div>
+  <div id="quien" aria-live="polite"></div>
+</header>
+
+<main id="contenido">
+  <section id="v-sesion" class="tarjeta estrecha">
+    <h1>Iniciar sesión</h1>
+    <form id="f-sesion">
+      <label for="usuario">Usuario</label><input id="usuario" autocomplete="username" required>
+      <label for="contrasena">Contraseña</label><input id="contrasena" type="password" autocomplete="current-password" required>
+      <button type="submit">Ingresar</button>
+      <p class="error" id="e-sesion" role="alert"></p>
+    </form>
+  </section>
+
+  <nav id="menu" hidden aria-label="Opciones">
+    <button data-v="v-ticket" class="activo">Registrar ticket</button>
+    <button data-v="v-bandeja">Bandeja priorizada</button>
+    <button data-v="v-cargar" data-rol="JEFE">Cargar registro</button>
+    <button data-v="v-perfil" data-rol="JEFE">Perfil histórico</button>
+    <button data-v="v-modelo" data-rol="JEFE">Modelo y métricas</button>
+    <button data-v="v-traza" data-rol="JEFE">Trazabilidad y reportes</button>
+    <button id="salir">Salir</button>
+  </nav>
+
+  <section id="v-ticket" class="vista" hidden>
+    <h1>Registrar ticket y predecir (CU-04)</h1>
+    <form id="f-ticket" class="rejilla"></form>
+    <div id="r-ticket" aria-live="polite"></div>
+  </section>
+
+  <section id="v-bandeja" class="vista" hidden>
+    <h1>Bandeja priorizada (CU-05)</h1>
+    <p>Tickets abiertos ordenados por la probabilidad de riesgo alto. Se marca «Riesgo alto» cuando P(Alto) ≥ 50 %.</p>
+    <div id="t-bandeja"></div>
+  </section>
+
+  <section id="v-cargar" class="vista" hidden>
+    <h1>Cargar y validar el registro histórico (CU-01)</h1>
+    <form id="f-cargar"><label for="archivo">Archivo .xlsx (hoja vista_modelado) o .csv</label>
+      <input id="archivo" type="file" accept=".xlsx,.csv" required><button type="submit">Validar y cargar</button></form>
+    <div id="r-cargar" aria-live="polite"></div>
+  </section>
+
+  <section id="v-perfil" class="vista" hidden>
+    <h1>Perfil histórico de incidentes (CU-02)</h1>
+    <form id="f-perfil" class="fila">
+      <label>Desde <input type="date" id="p-desde" value="2024-01-01"></label>
+      <label>Hasta <input type="date" id="p-hasta" value="2026-03-31"></label>
+      <label>Dimensión <select id="p-dim"><option value="area">Área</option><option value="sistema">Sistema</option><option value="franja_horaria">Franja horaria</option></select></label>
+      <button type="submit">Consultar</button></form>
+    <div id="r-perfil"></div>
+  </section>
+
+  <section id="v-modelo" class="vista" hidden>
+    <h1>Entrenar, activar y consultar métricas (CU-03, CU-06)</h1>
+    <button id="b-entrenar">Reentrenar con el último registro válido</button>
+    <div id="r-modelo" aria-live="polite"></div>
+  </section>
+
+  <section id="v-traza" class="vista" hidden>
+    <h1>Trazabilidad (CU-08) y exportación (CU-07)</h1>
+    <form id="f-traza" class="fila"><label>Ticket <input id="t-id" placeholder="TK-00001" required></label><button type="submit">Consultar</button></form>
+    <div id="r-traza"></div>
+    <h2>Exportar predicciones</h2>
+    <form id="f-exp" class="fila"><label>Desde <input type="date" id="x-desde"></label><label>Hasta <input type="date" id="x-hasta"></label><button type="submit">Descargar .xlsx</button></form>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

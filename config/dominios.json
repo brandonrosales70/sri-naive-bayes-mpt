@@ -1,0 +1,161 @@
+{
+ "tipo_equipo": [
+  "Impresora",
+  "Laptop",
+  "PC de escritorio",
+  "Periférico",
+  "Proyector/Pantalla",
+  "Router/Switch",
+  "Servidor"
+ ],
+ "procesador": [
+  "AMD Ryzen 3",
+  "AMD Ryzen 5",
+  "Intel Celeron",
+  "Intel Core 2 Duo",
+  "Intel Core i3",
+  "Intel Core i5",
+  "Intel Core i7",
+  "Intel Pentium",
+  "No aplica"
+ ],
+ "condicion": [
+  "En uso",
+  "Garantía/Proveedor",
+  "No aplica",
+  "Obsoleto",
+  "Reparación interna"
+ ],
+ "sistema": [
+  "Antivirus",
+  "Audiovisual",
+  "Correo institucional",
+  "Directorio activo",
+  "Equipamiento de usuario",
+  "Impresión",
+  "Navegador web",
+  "Ofimática",
+  "Red/Internet",
+  "SEACE",
+  "SIAF",
+  "SIGA",
+  "Salas de reuniones",
+  "Servidor",
+  "Sistema de planillas",
+  "Sistema de rentas",
+  "Trámite documentario",
+  "VPN"
+ ],
+ "area": [
+  "Alcaldía",
+  "Gerencia Municipal",
+  "Gerencia de Administración Tributaria",
+  "Gerencia de Desarrollo Social",
+  "Gerencia de Infraestructura y Desarrollo Urbano",
+  "Gerencia de Servicios a la Comunidad",
+  "Oficina General de Administración",
+  "Oficina General de Asesoría Jurídica",
+  "Oficina General de Planeamiento y Presupuesto",
+  "Oficina de Abastecimiento",
+  "Oficina de Contabilidad",
+  "Oficina de Control Patrimonial y Maquinarias",
+  "Oficina de Informática",
+  "Oficina de Presupuesto",
+  "Oficina de Recursos Humanos",
+  "Oficina de Tesorería",
+  "Secretaría General",
+  "Subgerencia de Catastro y Acondicionamiento Territorial",
+  "Subgerencia de Obras y Liquidaciones",
+  "Subgerencia de Recaudaciones",
+  "Subgerencia de Seguridad Ciudadana"
+ ],
+ "canal": [
+  "Correo",
+  "Presencial",
+  "Teléfono",
+  "WhatsApp"
+ ],
+ "alcance_usuarios": [
+  "1",
+  "Toda el área",
+  "Varios"
+ ],
+ "impacto": [
+  "Alto",
+  "Medio",
+  "Bajo"
+ ],
+ "urgencia": [
+  "Alta",
+  "Media",
+  "Baja"
+ ],
+ "dia_semana": [
+  "lunes",
+  "martes",
+  "miércoles",
+  "jueves",
+  "viernes",
+  "sábado",
+  "domingo"
+ ],
+ "franja_horaria": [
+  "Apertura (8-10)",
+  "Media mañana (10-13)",
+  "Tarde (13-16)",
+  "Cierre (16-17)",
+  "Fuera de horario"
+ ],
+ "nivel_riesgo": [
+  "Alto",
+  "Medio",
+  "Bajo"
+ ],
+ "mes": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "semana_mes": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "fin_de_semana": [
+  "0",
+  "1"
+ ],
+ "feriado": [
+  "0",
+  "1"
+ ],
+ "cierre_mes": [
+  "0",
+  "1"
+ ],
+ "conjunto": [
+  "entrenamiento",
+  "validacion",
+  "prueba"
+ ],
+ "tipo_incidente": [
+  "Accesos y cuentas",
+  "Audiovisual y salas",
+  "Hardware",
+  "Impresoras",
+  "Red e Internet",
+  "Sistemas institucionales",
+  "Software"
+ ]
+}
